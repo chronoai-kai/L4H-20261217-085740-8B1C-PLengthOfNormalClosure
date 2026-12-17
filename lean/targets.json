@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-085740-8B1C-PLengthOfNormalClosure",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "548128fd178326876244d6ffdcbb0415a324ca7780a5e98a78db62f2148dbc06",
+      "source": {
+        "revision": "a18c09a19402900c70006f1d8031a0b4f4917020",
+        "path": "README.md",
+        "sha256": "58b4a8cda428c7fd9c5c5730b69adf911b0897c612c062286b58eddc59b78e2a",
+        "authors": [
+          "E. I. Khukhro"
+        ],
+        "locator": "Kourovka Notebook Problem 21.64, line 1, statement.text, version 1, bound in the pair (p,e)",
+        "prior_credit": "E. I. Khukhro posed both forms of this question in the Kourovka Notebook. González-Sánchez and Spagnuolo recall the Hall–Higman bound in terms of the exponent of the whole Sylow subgroup. Moravec's Theorem 1.2 uses its powerful class."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every prime $p$ and integer $e\\ge 0$, is there an integer $b\\ge 0$ with the following property? Whenever $G$ is a finite $p$-soluble group, $P$ is a Sylow $p$-subgroup of $G$ and $A\\trianglelefteq P$ has exponent $p^e$, the normal closure of $A$ in $G$ has $p$-length at most $b$.",
+          "title": "Is the p-length of the normal closure bounded in terms of the prime and exponent parameter?",
+          "value": "An affirmative answer would control the normal closure using the exponent of just one normal subgroup of the Sylow subgroup, even when the Sylow subgroup itself has large exponent."
+        },
+        "zh": {
+          "statement": "对每个素数 $p$ 和整数 $e\\ge 0$，是否存在非负整数上界 $b$，使下述结论成立？若 $G$ 是有限 $p$ 可解群，$P$ 是 $G$ 的西洛 $p$ 子群，$A\\trianglelefteq P$ 且 $A$ 的幂指数为 $p^e$，则 $A$ 在 $G$ 中的正规闭包的 $p$ 长度至多为 $b$。",
+          "title": "正规闭包的 p 长度能否只用素数 p 和指数参数 e 控制？",
+          "value": "若答案为是，即使整个西洛子群的幂指数很大，也能用其中一个正规子群的幂指数和素数来控制该子群在全群中的正规闭包。"
+        }
+      }
+    }
+  }
 }
