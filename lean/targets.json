@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "548128fd178326876244d6ffdcbb0415a324ca7780a5e98a78db62f2148dbc06",
-      "source": {
-        "revision": "a18c09a19402900c70006f1d8031a0b4f4917020",
-        "path": "README.md",
-        "sha256": "58b4a8cda428c7fd9c5c5730b69adf911b0897c612c062286b58eddc59b78e2a",
-        "authors": [
-          "E. I. Khukhro"
-        ],
-        "locator": "Kourovka Notebook Problem 21.64, line 1, statement.text, version 1, bound in the pair (p,e)",
-        "prior_credit": "E. I. Khukhro posed both forms of this question in the Kourovka Notebook. González-Sánchez and Spagnuolo recall the Hall–Higman bound in terms of the exponent of the whole Sylow subgroup. Moravec's Theorem 1.2 uses its powerful class."
-      },
       "reading": {
         "en": {
           "statement": "For every prime $p$ and integer $e\\ge 0$, is there an integer $b\\ge 0$ with the following property? Whenever $G$ is a finite $p$-soluble group, $P$ is a Sylow $p$-subgroup of $G$ and $A\\trianglelefteq P$ has exponent $p^e$, the normal closure of $A$ in $G$ has $p$-length at most $b$.",
@@ -35,7 +23,43 @@
           "title": "正规闭包的 p 长度能否只用素数 p 和指数参数 e 控制？",
           "value": "若答案为是，即使整个西洛子群的幂指数很大，也能用其中一个正规子群的幂指数和素数来控制该子群在全群中的正规闭包。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A trivial subgroup has exponent one. Its normal closure has length zero, witnessed by an empty series. For a nontrivial p-group a single step to the identity gives length at most one. The prime two is included.",
+        "correspondence": {
+          "conclusion": "For every prime $p$ and integer $e\\ge 0$, is there an integer $b\\ge 0$ with the following property? Whenever $G$ is a finite $p$-soluble group, $P$ is a Sylow $p$-subgroup of $G$ and $A\\trianglelefteq P$ has exponent $p^e$, the normal closure of $A$ in $G$ has $p$-length at most $b$.",
+          "correspondence": "Existence of any such series expresses p-solubility. Existence of one with at most b counted steps is equivalent to an upper bound b on the minimum. The image of A under the inclusion of P in G is used to form the normal closure in G. The exponent is measured on A.",
+          "definitions": "The series runs strictly down from the full group to the identity. Each next subgroup is normal in its predecessor. Its relative index is the factor order. A factor has order prime to p or a power of p. Divisibility by p counts precisely the nontrivial p-group factors.",
+          "hypotheses": "A finite group is $p$-soluble if it has a subnormal series whose factors have order a power of $p$ or coprime to $p$. Its $p$-length is the least number of nontrivial $p$-group factors in such a series. The exponent of $A$ is exactly $p^e$. Normality is required in the Sylow subgroup.",
+          "reviewer": "site-review-poPeqi68E0IKK8MlGXSQa0uJGN5HKNONIkEzgvQ8vj4",
+          "scope": "The prime and exponent parameter are fixed before the bound. All groups and both subgroups are chosen afterwards.",
+          "source_statement": "Is it true that if a normal subgroup $A$ of a Sylow $p$-subgroup of a $p$-soluble finite group $G$ has exponent $p^e$, then the normal closure of $A$ in $G$ has $(p,e)$-bounded (or even $e$-bounded) $p$-length?"
+        },
+        "dependencies": "Mathlib Sylow subgroups, normality, subgroup index, normal closure, finite sets and monoid exponent.",
+        "domains": "Finite p-soluble groups, primes, nonnegative exponent parameters, all Sylow p-subgroups and their normal subgroups.",
+        "evidence": {
+          "audit_sha256": "494fbb3da2595c77adf3416a667f49d5af8d7affd70a6f286dd23a97fe4cda44",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d75e5f04f106342a40cf0d347e331947aab005b56ba52ed1857935848eddf076"
+        },
+        "nonvacuity": "For any prime and positive exponent parameter, take G cyclic of order p to that power and take P and A equal to G. For exponent parameter zero take A trivial.",
+        "preparer": "site-publication-a18c09a19402900c70006f1d8031a0b4f4917020",
+        "reviewer": "site-review-poPeqi68E0IKK8MlGXSQa0uJGN5HKNONIkEzgvQ8vj4",
+        "source_sha256": "58b4a8cda428c7fd9c5c5730b69adf911b0897c612c062286b58eddc59b78e2a",
+        "target_digest": "548128fd178326876244d6ffdcbb0415a324ca7780a5e98a78db62f2148dbc06"
+      },
+      "source": {
+        "authors": [
+          "E. I. Khukhro"
+        ],
+        "locator": "Kourovka Notebook Problem 21.64, line 1, statement.text, version 1, bound in the pair (p,e)",
+        "path": "README.md",
+        "prior_credit": "E. I. Khukhro posed both forms of this question in the Kourovka Notebook. González-Sánchez and Spagnuolo recall the Hall–Higman bound in terms of the exponent of the whole Sylow subgroup. Moravec's Theorem 1.2 uses its powerful class.",
+        "revision": "a18c09a19402900c70006f1d8031a0b4f4917020",
+        "sha256": "58b4a8cda428c7fd9c5c5730b69adf911b0897c612c062286b58eddc59b78e2a"
+      },
+      "state": "ready",
+      "target_digest": "548128fd178326876244d6ffdcbb0415a324ca7780a5e98a78db62f2148dbc06"
     }
   }
 }
