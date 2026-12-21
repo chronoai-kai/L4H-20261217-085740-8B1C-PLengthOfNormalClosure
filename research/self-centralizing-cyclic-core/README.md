@@ -11,3 +11,11 @@ A finite $p$-soluble group with $O_{p'}(G)=1$ has $C_G(O_p(G))\le O_p(G)$ by the
 Compile the frozen `lean/targets/proposition/Target.lean` as `Target.olean` on the Lean search path. Both declarations passed Lean 4.35.0 at trust level zero with warnings treated as errors using Mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679`.
 
 The general exponent-only bound remains open. Developed in Codex with GPT-6 and shared under CC BY 4.0. [Frozen target](https://github.com/lean4human/L4H-20261217-085740-8B1C-PLengthOfNormalClosure/blob/3d68e9893c45729e1c6b0bb4d2cdf7e01235272e/lean/targets/proposition/Target.lean)
+
+## A unique minimal normal subgroup in the quotient reduction
+
+Lean verifies the finite-group step in the minimal counterexample argument. Suppose every quotient by a nontrivial normal subgroup satisfies the required bound, and combining two such bounds with disjoint kernels would give the bound for the original group. If the original bound fails, the group has a unique minimal nontrivial normal subgroup.
+
+The nontrivial normal subgroups form a finite partially ordered set. If two minimal members are distinct, their intersection must be trivial by minimality. Combining their quotient bounds would then contradict failure on the original group. The theorem takes the quotient bound and its lifting property as hypotheses, so it also applies when a bound refers to the image of a marked subgroup. [Written reduction](https://github.com/lean4human/L4H-20261217-085740-8B1C-PLengthOfNormalClosure/issues/2#issuecomment-7857880734)
+
+Lean 4.35.0 checked `MinimalNormalReduction.lean` at trust level zero with warnings treated as errors. The reduction leaves the required p-length bound open in Lean.
