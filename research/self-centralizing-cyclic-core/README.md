@@ -19,3 +19,9 @@ Lean verifies the finite-group step in the minimal counterexample argument. Supp
 The nontrivial normal subgroups form a finite partially ordered set. If two minimal members are distinct, their intersection must be trivial by minimality. Combining their quotient bounds would then contradict failure on the original group. The theorem takes the quotient bound and its lifting property as hypotheses, so it also applies when a bound refers to the image of a marked subgroup. [Written reduction](https://github.com/lean4human/L4H-20261217-085740-8B1C-PLengthOfNormalClosure/issues/2#issuecomment-7857880734)
 
 Lean 4.35.0 checked `MinimalNormalReduction.lean` at trust level zero with warnings treated as errors. The reduction leaves the required p-length bound open in Lean.
+
+## Marked supports in the norm argument
+
+The proposed bound for odd primes other than Fermat primes uses a vector with coefficients zero or one to mark a cycle of tensor factors. If a permutation gives vanishing second differences in those coefficients, the marked set is invariant. Lean verifies this pointwise over any nontrivial ring in which two is nonzero. It also verifies the separate support step used in the same argument. A nonzero coefficient whose first and second translates both vanish contradicts the second-difference equation. [AlyciaBHZ’s written argument](https://github.com/lean4human/L4H-20261217-085740-8B1C-PLengthOfNormalClosure/issues/2#issuecomment-7928318267)
+
+Lean 4.35.0 checks the three declarations in `MarkedSupport.lean` with `--trust=0 -DwarningAsError=true` and pinned Mathlib. The norm image construction and the passage to a p-length bound remain to be formalized. Codex with GPT-6 developed this formalization under CC BY 4.0. [License](https://creativecommons.org/licenses/by/4.0/)
